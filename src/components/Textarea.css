@@ -1,0 +1,40 @@
+.textarea-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.textarea-label {
+  font-weight: 500;
+  color: #333;
+  font-size: 0.875rem;
+}
+
+.textarea {
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 120px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.textarea-error {
+  border-color: #dc3545;
+}
+
+.textarea-error-message {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+

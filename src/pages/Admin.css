@@ -1,0 +1,224 @@
+.admin {
+  width: 100%;
+}
+
+.admin h1 {
+  margin: 0 0 2rem 0;
+  color: #333;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.tab-button {
+  padding: 0.75rem 1.5rem;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s;
+  margin-bottom: -2px;
+}
+
+.tab-button:hover {
+  color: #667eea;
+}
+
+.tab-button.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.admin-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.admin-search-bar {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+}
+
+.admin-search-bar .input-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.book-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.book-form h3 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.books-list,
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.book-item,
+.user-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.book-item-content {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+.book-item-image {
+  width: 100px;
+  height: 150px;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.book-item-image img {
+  object-fit: contain;
+}
+
+.book-item-info {
+  flex: 1;
+}
+
+.book-item-info h4 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.book-item-info p {
+  margin: 0.25rem 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.book-item-actions,
+.user-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.user-info h4 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.user-info p {
+  margin: 0.25rem 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.price-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.price-form h3 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+}
+
+.price-free {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.price-original {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 0.5rem;
+}
+
+.price-discount {
+  background: #dc3545;
+  color: white;
+  padding: 0.125rem 0.375rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.price-final {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.admin-analytics {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .book-item,
+  .user-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .book-item-actions,
+  .user-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+

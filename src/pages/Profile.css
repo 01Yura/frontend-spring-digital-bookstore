@@ -1,0 +1,104 @@
+.profile {
+  width: 100%;
+}
+
+.profile h1 {
+  margin: 0 0 2rem 0;
+  color: #333;
+}
+
+.profile-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.profile-section h2 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.review-item {
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.review-book-link {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.review-book-link:hover {
+  text-decoration: underline;
+}
+
+.review-date {
+  color: #999;
+  font-size: 0.875rem;
+}
+
+.review-text {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.loading,
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  color: #999;
+}
+
+.error {
+  text-align: center;
+  padding: 2rem;
+  color: #dc3545;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.user-info-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.user-info-item:last-child {
+  border-bottom: none;
+}
+
+.user-info-label {
+  font-weight: 600;
+  color: #333;
+  min-width: 80px;
+}
+
+.user-info-value {
+  color: #666;
+  flex: 1;
+}
+

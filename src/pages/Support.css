@@ -1,0 +1,94 @@
+.support-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 60vh;
+  padding: 2rem 0;
+}
+
+.support-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  max-width: 800px;
+  width: 100%;
+}
+
+.support-card h2 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 2rem;
+}
+
+.support-description {
+  color: #666;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.support-forms {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.support-form-section {
+  border-top: 2px solid #f0f0f0;
+  padding-top: 2rem;
+}
+
+.support-form-section:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.support-form-section h3 {
+  margin: 0 0 1.5rem 0;
+  color: #444;
+  font-size: 1.3rem;
+}
+
+.support-char-count {
+  text-align: right;
+  color: #999;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.support-file-input {
+  margin-bottom: 1rem;
+}
+
+.support-file-info {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.support-file-info p {
+  margin: 0.25rem 0;
+  color: #555;
+}
+
+.support-submit {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .support-card {
+    padding: 1.5rem;
+  }
+
+  .support-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .support-form-section h3 {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,267 @@
+.book-details {
+  width: 100%;
+}
+
+.back-button {
+  margin-bottom: 1rem;
+}
+
+.book-details-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.book-details-main {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.book-details-image {
+  width: 100%;
+}
+
+.book-details-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.book-details-info h1 {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.book-author,
+.book-genre,
+.book-year {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.book-rating {
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rating-value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.rating-count {
+  color: #999;
+}
+
+.book-description {
+  margin: 1.5rem 0;
+}
+
+.book-description h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.book-description p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.book-price-section {
+  margin: 1.5rem 0;
+}
+
+.book-price {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.price-original {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.price-discount {
+  background: #dc3545;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.price-final {
+  color: #28a745;
+  font-weight: 700;
+}
+
+.book-price-free {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #28a745;
+}
+
+.book-actions-buttons {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.download-button,
+.purchase-button {
+  margin-top: 0;
+  min-width: 200px;
+}
+
+.test-cards-button {
+  margin-top: 0;
+  background-color: rgba(108, 117, 125, 0.3);
+  color: #6c757d;
+  border-color: rgba(108, 117, 125, 0.5);
+}
+
+.test-cards-button:hover {
+  background-color: rgba(108, 117, 125, 0.4);
+  border-color: rgba(108, 117, 125, 0.6);
+}
+
+.book-actions {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.rating-section,
+.review-section,
+.message-section {
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 2rem;
+}
+
+.rating-section:last-child,
+.review-section:last-child,
+.message-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.rating-section h3,
+.review-section h3,
+.message-section h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.rating-input {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.rating-input .input-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.message-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.reviews-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reviews-section h2 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.review-item {
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.review-date {
+  color: #999;
+  font-size: 0.875rem;
+}
+
+.review-text {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.no-reviews {
+  color: #999;
+  text-align: center;
+  padding: 2rem;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.error {
+  color: #dc3545;
+}
+
+@media (max-width: 768px) {
+  .book-details-main {
+    grid-template-columns: 1fr;
+  }
+
+  .book-details-image {
+    max-width: 200px;
+    margin: 0 auto;
+  }
+
+  .rating-input {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
