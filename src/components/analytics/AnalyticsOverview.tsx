@@ -34,7 +34,7 @@ export const AnalyticsOverview: React.FC = () => {
             Или просто не запущена Kafka и микросервис аналитики (что вероятнее
             всего, если вы сейчас на it-app.online)
             {"\n"}
-            Сервак it-app.online дохлый, не тянет кафку, но вы можете легко
+            Сервак it-app.online дохлый, не тянет ни Кафку, ни Promrtheus с Graphana, ни тем более ELK стек, но вы можете легко
             развернуть полостью рабочее приложение{" "}
             <a
               href="https://it-yura.online/ru/local-app.html"
