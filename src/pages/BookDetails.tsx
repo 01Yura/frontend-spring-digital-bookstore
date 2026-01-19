@@ -287,6 +287,12 @@ export const BookDetails: React.FC = () => {
   const handlePurchase = async () => {
     if (!id || !book) return;
     
+    // Если пользователь не авторизован, перенаправляем на страницу входа
+    if (!isAuthenticated) {
+      navigate('/login', { state: { from: location.pathname } });
+      return;
+    }
+    
     // Если книга уже куплена - сразу скачиваем
     if (isPurchased) {
       handleDownload();
@@ -496,9 +502,9 @@ export const BookDetails: React.FC = () => {
                 </div>
               )}
             </div>
-            {isAuthenticated && book.hasFile && (
+            {book.hasFile && (
               <div className="book-actions-buttons">
-                {book.price === 0 || isPurchased ? (
+                {isAuthenticated && (book.price === 0 || isPurchased) ? (
                   <Button 
                     onClick={handleDownload} 
                     className="download-button" 
@@ -506,7 +512,16 @@ export const BookDetails: React.FC = () => {
                   >
                     📥 Скачать PDF
                   </Button>
-                ) : (
+                ) : !isAuthenticated && book.price === 0 ? (
+                  // Бесплатная книга, но пользователь не авторизован
+                  <Button 
+                    onClick={() => navigate('/login')} 
+                    className="purchase-button" 
+                    data-testid="book-details-login-button"
+                  >
+                    🔐 Войти для скачивания
+                  </Button>
+                ) : book.price > 0 ? (
                   <>
                     <Button 
                       onClick={handlePurchase} 
@@ -527,7 +542,7 @@ export const BookDetails: React.FC = () => {
                       Карты тут
                     </Button>
                   </>
-                )}
+                ) : null}
               </div>
             )}
           </div>
