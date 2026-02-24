@@ -14,6 +14,7 @@ import { Input } from '../components/Input';
 import { Alert } from '../components/Alert';
 import { PaymentBanner } from '../components/PaymentBanner';
 import { BookImage } from '../components/BookImage';
+import { Book3DViewer } from '../components/Book3DViewer';
 import { AxiosError } from 'axios';
 import { ErrorResponse } from '../types/api';
 import './BookDetails.css';
@@ -36,6 +37,7 @@ export const BookDetails: React.FC = () => {
   const [sendingMessage, setSendingMessage] = useState(false);
   const [isPurchased, setIsPurchased] = useState(false);
   const [purchasing, setPurchasing] = useState(false);
+  const [show3D, setShow3D] = useState(false);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
   const [paymentMessage, setPaymentMessage] = useState<{
     type: 'success' | 'pending' | 'cancelled' | null;
@@ -461,8 +463,19 @@ export const BookDetails: React.FC = () => {
 
       <div className="book-details-content">
         <div className="book-details-main">
-          <div className="book-details-image">
-            <BookImage bookId={book.id} alt={book.title} />
+          <div className={`book-details-image ${show3D ? 'book-details-image--3d' : ''}`}>
+            <button
+              className={`book-3d-toggle ${show3D ? 'active' : ''}`}
+              onClick={() => setShow3D(!show3D)}
+              title={show3D ? 'Обычный вид' : '3D просмотр'}
+            >
+              {show3D ? '📷 2D' : '👁 3D'}
+            </button>
+            {show3D ? (
+              <Book3DViewer bookId={book.id} alt={book.title} title={book.title} />
+            ) : (
+              <BookImage bookId={book.id} alt={book.title} />
+            )}
           </div>
           <div className="book-details-info">
             <h1>{book.title}</h1>
